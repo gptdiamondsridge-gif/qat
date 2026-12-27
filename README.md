@@ -3,7 +3,7 @@
 </p>
 
 > **Preview fork.** Canonical source, documentation and releases live at **[Yousofalali/qat](https://github.com/Yousofalali/qat)**.
-> Latest canonical release: **[v2.6.0](https://github.com/Yousofalali/qat/releases/tag/v2.6.0)** · Product page: **[qat.steadywrk.app](https://qat.steadywrk.app)** · Docs: **[yousofalali.github.io/qat](https://yousofalali.github.io/qat/)** · Network Registry: **[https://yousofalali.github.io/network-registry/](https://yousofalali.github.io/network-registry/)** · Estate overview: **[https://yousofalali.github.io/steadywrk-fusion/](https://yousofalali.github.io/steadywrk-fusion/)**.
+> Latest canonical release: **[v2.6.0](https://github.com/Yousofalali/qat/releases/tag/v2.6.0)** · Product page: **[qat.steadywrk.app](https://qat.steadywrk.app)** · Docs: **[yousofalali.github.io/qat](https://yousofalali.github.io/qat/)**  · Estate overview: **[https://yousofalali.github.io/steadywrk-fusion/](https://yousofalali.github.io/steadywrk-fusion/)**.
 > This fork keeps the Aegis preview builds: [v2.5.1-aegis-preview.2](https://github.com/gptdiamondsridge-gif/qat/releases/tag/v2.5.1-aegis-preview.2) · [v2.5.1-aegis-preview.1](https://github.com/gptdiamondsridge-gif/qat/releases/tag/v2.5.1-aegis-preview.1).
 
 <div align="center">
