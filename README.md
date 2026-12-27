@@ -2,6 +2,10 @@
   <a href="#english"><img src="docs/banner.png" width="860" alt="QAT — Agents act. QAT proves. From Aqaba, with proof." /></a>
 </p>
 
+> **Preview fork.** Canonical source, documentation and releases live at **[Yousofalali/qat](https://github.com/Yousofalali/qat)**.
+> Latest canonical release: **[v2.6.0](https://github.com/Yousofalali/qat/releases/tag/v2.6.0)** · Product page: **[qat.steadywrk.app](https://qat.steadywrk.app)** · Docs: **[yousofalali.github.io/qat](https://yousofalali.github.io/qat/)** · Network Registry: **[https://yousofalali.github.io/network-registry/](https://yousofalali.github.io/network-registry/)** · Estate overview: **[https://yousofalali.github.io/steadywrk-fusion/](https://yousofalali.github.io/steadywrk-fusion/)**.
+> This fork keeps the Aegis preview builds: [v2.5.1-aegis-preview.2](https://github.com/gptdiamondsridge-gif/qat/releases/tag/v2.5.1-aegis-preview.2) · [v2.5.1-aegis-preview.1](https://github.com/gptdiamondsridge-gif/qat/releases/tag/v2.5.1-aegis-preview.1).
+
 <div align="center">
   <img src="assets/brand/qat-mark-512.png" width="112" alt="QAT emblem — an eight-pointed Nabataean star" />
   <h1>QAT · قَطّ</h1>
@@ -99,9 +103,9 @@ More: [try it in the browser](https://yousofalali.github.io/qat/) · [check a re
 
 ## English
 
-### v2.5.0 — the current release
+### v2.5.0 — the release this fork snapshot is based on
 
-**QAT v2.5.0** is current ([release](https://github.com/Yousofalali/qat/releases/tag/v2.5.0)). New in it:
+**QAT v2.5.0** is the base of this fork snapshot ([release](https://github.com/Yousofalali/qat/releases/tag/v2.5.0)). Canonical latest is **[v2.6.0](https://github.com/Yousofalali/qat/releases/tag/v2.6.0)** on Yousofalali/qat; this fork's `main` predates the Aegis merge. New in v2.5.0:
 
 - **Files with passwords and keys** — `.env`, private keys, credential files and the like inside the project are refused under `--auto-scope`, also when a search asks for them by name.
 - **In front of what you already use** — `qat wrap` for the MCP servers of Claude, Cursor, VS Code, Copilot and Gemini CLI. [WRAP](docs/WRAP.md)
@@ -131,7 +135,7 @@ The v2.2.0 release, which this tree still includes, added the following on top o
 - **STEADYWORK live-estate proof** — read-only scoped audit of 5 domains / 180 URLs → 417-record proof, 6/6 negative boundary denials (`dist/steadywrk-estate-v1.2.0.qat-proof`).
 <!-- claims:ignore:end -->
 
-**Built in Aqaba · STEADYWORK** — MCP hardening sprints, red-team audits, sovereign deployments → [steadywrk.app/yousof](https://steadywrk.app/yousof)
+**Built in Aqaba · STEADYWORK** — MCP hardening sprints, red-team audits, sovereign deployments → [steadywrk.app/yousof](https://yousof.steadywrk.app)
 
 ### The 30-second version
 
@@ -351,10 +355,10 @@ Full task table, methods and caveats: [docs/BENCHMARKS.md](docs/BENCHMARKS.md) �
 
 ### Status, conduct, cite
 
-- **Status:** v2.5.0 ([release](https://github.com/Yousofalali/qat/releases/tag/v2.5.0)), Windows 11 x64. Linux CLI built and smoke-tested in CI; Linux / Ring-0 runtime and Linux HUD are unverified. QAT Bench v0 covers 4/12 tasks ([QATT-0005](docs/CLAIMS.md)); the rest are `not_run` or `BLOCKED`.
+- **Status:** this fork snapshot is v2.5.0 ([release](https://github.com/Yousofalali/qat/releases/tag/v2.5.0)); canonical latest is [v2.6.0](https://github.com/Yousofalali/qat/releases/tag/v2.6.0) on Yousofalali/qat. Windows 11 x64. Linux CLI built and smoke-tested in CI; Linux / Ring-0 runtime and Linux HUD are unverified. QAT Bench v0 covers 4/12 tasks ([QATT-0005](docs/CLAIMS.md)); the rest are `not_run` or `BLOCKED`.
 - **Contributing:** issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md) and [docs/CLAIMS.md](docs/CLAIMS.md) first — claims need receipts. Security reports go through [SECURITY.md](SECURITY.md).
 - **Cite:** cite the repository and the recorded run id. See [CITATION.cff](CITATION.cff); archived DOI: [10.5281/zenodo.25463794](https://doi.org/10.5281/zenodo.25463794).
-- **Maintainer:** [Yousof Almalkawi](https://steadywrk.app/yousof) — founder, STEADYWRK · Aqaba, Jordan.
+- **Maintainer:** [Yousof Almalkawi](https://yousof.steadywrk.app) — founder, STEADYWRK · Aqaba, Jordan.
 - **Licence of contributions:** Apache-2.0 (inbound = outbound).
 
 <p align="center"><sub>Built in Aqaba. Open to the world. — <strong>قَطّ</strong></sub></p>
@@ -373,7 +377,7 @@ Full task table, methods and caveats: [docs/BENCHMARKS.md](docs/BENCHMARKS.md) �
 
 **قَطّ** طبقةُ تحكّمٍ محلية مفتوحة المصدر لوكلاء الأمن المستقلّين: **نطاقٌ موقّع** يحدّد ما يجوز للوكيل لمسه (ظرف الطيران)، و**سجلٌّ غير قابل للعبث** بتجزئة Merkle-DAG يسجّل ما فعله فعلًا (الصندوق الأسود)، و**إثبات `.qat-proof`** يمكن لأي شخص التحقق منه وإعادة تشغيله دون اتصال.
 
-**ابدأ الآن:** [الملعب التجريبي (WASM)](https://yousofalali.github.io/qat/) · [خادم MCP](mcp/README.md) · [الدليل السريع](docs/QUICKSTART.md) · [يوسف الملكاوي · /yousof](https://steadywrk.app/ar/yousof)
+**ابدأ الآن:** [الملعب التجريبي (WASM)](https://yousofalali.github.io/qat/) · [خادم MCP](mcp/README.md) · [الدليل السريع](docs/QUICKSTART.md) · [يوسف الملكاوي · /yousof](https://yousof.steadywrk.app)
 
 **سطر واحد للبدء:** `git clone https://github.com/Yousofalali/qat && cd qat && cargo build --release -p qat-cli --locked` ثم `.\target\release\qat.exe doctor`.
 
@@ -390,6 +394,6 @@ Full task table, methods and caveats: [docs/BENCHMARKS.md](docs/BENCHMARKS.md) �
 
 **ابدأ:** [COMMANDS](docs/COMMANDS.md) · [QUICKSTART](docs/QUICKSTART.md) · [INSTALL](docs/INSTALL.md) · [DEMO](docs/DEMO.md) · [ARCHITECTURE](docs/ARCHITECTURE.md) · [QAT PROOF SPEC](docs/QAT_PROOF_SPEC.md) · [MCP](mcp/README.md) · [THREAT MODEL](docs/THREAT_MODEL.md) · [CLAIMS](docs/CLAIMS.md)
 
-**المشرف:** [يوسف الملكاوي](https://steadywrk.app/ar/yousof) — مؤسس STEADYWRK · العقبة، الأردن.
+**المشرف:** [يوسف الملكاوي](https://yousof.steadywrk.app) — مؤسس STEADYWRK · العقبة، الأردن.
 
 </div>
